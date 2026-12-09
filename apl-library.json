@@ -1,20 +1,20 @@
 {
-  "name": "opentimestamps",
-  "package": "opentimestamps",
-  "version": "1.0.0",
-  "title": "مكتبة opentimestamps — مكتبة opentimestamps للغة APL للغة APL",
-  "description": "مكتبة opentimestamps للغة APL. كلمات عربية للغة APL تلف حزمة opentimestamps.",
-  "entry": "opentimestamps_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "opentimestamps"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "opentimestamps"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-opentimestamps"
+ "name": "opentimestamps",
+ "package": "opentimestamps",
+ "version": "1.0.0",
+ "title": "مكتبة opentimestamps للغة APL",
+ "description": "مكتبة opentimestamps للغة APL. كلمات عربية للغة APL تلف حزمة opentimestamps.",
+ "entry": "opentimestamps_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "opentimestamps"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "opentimestamps"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-opentimestamps"
 }
